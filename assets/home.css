@@ -685,3 +685,21 @@ details p { padding: 0 48px 24px 0; color: var(--muted); font-size: 13px; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+/* ============ SPONSORS(広告掲載・スポンサー募集) ============ */
+.sponsor-notice { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 12px; padding: 9px 18px; color: #fff; background: var(--green-deep); font-size: 13px; font-weight: 700; line-height: 1.5; text-align: center; }
+.sponsor-notice strong { font-weight: 900; }
+.sponsor-notice-arrow { transition: transform .2s var(--ease); }
+.sponsor-notice:hover .sponsor-notice-arrow { transform: translateX(3px); }
+.sponsor-section .section-head h2 span { color: var(--green); }
+.sponsor-cta { margin-top: 40px; text-align: center; }
+.sponsor-cta .btn { min-height: 52px; padding: 13px 30px; font-size: 15px; }
+.sponsor-cta p { margin-top: 14px; color: var(--muted); font-size: 13px; line-height: 1.8; }
+.sponsor-cta p a { color: var(--green); font-weight: 800; border-bottom: 1px solid currentColor; }
+.sponsor-cta .sponsor-more { margin-top: 18px; font-size: 14px; }
+.ad-phrase { display: inline-block; }
+.guide-table.ad-table { min-width: 0; }
+.ad-table td:first-child { white-space: nowrap; font-weight: 800; }
+@media (max-width: 620px) {
+  .sponsor-notice { font-size: 12px; }
+  .sponsor-section .section-head h2 { font-size: 27px; }
+}
