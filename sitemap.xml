@@ -102,4 +102,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
+  <url><loc>https://fidoca.jp/guide/gas-calculator.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://fidoca.jp/guide/economy-calculator.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://fidoca.jp/guide/split-calculator.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://fidoca.jp/guide/annual-calculator.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://fidoca.jp/guide/detour-calculator.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://fidoca.jp/guide/hybrid-calculator.html</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>

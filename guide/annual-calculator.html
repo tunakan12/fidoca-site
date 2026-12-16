@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>車の年間維持費シミュレーター｜無料・登録不要 | フィドカ</title>
+<meta name="description" content="ガソリン代、駐車場代、保険、税金、整備費から年間の維持費と月平均を試算します。入力した数字はブラウザ内で計算します。">
+<link rel="canonical" href="https://fidoca.jp/guide/annual-calculator.html">
+<link rel="icon" href="../fidoca-icon.png">
+<meta property="og:title" content="車の年間維持費シミュレーター | フィドカ">
+<meta property="og:description" content="ガソリン代、駐車場代、保険、税金、整備費から年間の維持費と月平均を試算します。">
+<meta property="og:url" content="https://fidoca.jp/guide/annual-calculator.html">
+<meta property="og:image" content="https://fidoca.jp/assets/og-fidoca-v2.png">
+<link rel="stylesheet" href="../assets/home.css">
+<link rel="stylesheet" href="../assets/calculator.css">
+<script defer src="../assets/calculator.js"></script>
+</head>
+<body>
+<header class="site-header"><nav class="nav"><a class="brand" href="../index.html"><img alt="" src="../fidoca-icon.png" width="42" height="42">Fidoca</a><a href="./index.html">お役立ちガイド</a></nav></header>
+<main class="calc">
+<span class="kicker">フィドカの無料計算ツール</span>
+<h1>車の年間維持費シミュレーター</h1>
+<p>ガソリン代、駐車場代、保険、税金、整備費から年間の維持費と月平均を試算します。</p>
+<div class="calculator">
+<form data-calculator="annual" autocomplete="off">
+<label><span>年間走行距離</span><input type="number" required inputmode="numeric" min="0" max="1000000" step="1" value="10000"><small>km</small></label>
+<label><span>燃費</span><input type="number" required inputmode="decimal" min="0.1" max="200" step="0.1" value="15"><small>km/L</small></label>
+<label><span>ガソリン単価</span><input type="number" required inputmode="numeric" min="1" max="999" step="1" value="165"><small>円/L</small></label>
+<label><span>駐車場代（月額）</span><input type="number" required inputmode="numeric" min="0" max="99999999" step="1" value="8000"><small>円</small></label>
+<label><span>保険料（年額）</span><input type="number" required inputmode="numeric" min="0" max="99999999" step="1" value="60000"><small>円</small></label>
+<label><span>税金（年額）</span><input type="number" required inputmode="numeric" min="0" max="99999999" step="1" value="30000"><small>円</small></label>
+<label><span>整備・車検費用（年換算）</span><input type="number" required inputmode="numeric" min="0" max="99999999" step="1" value="50000"><small>円</small></label>
+<button type="reset">入力例に戻す</button>
+</form>
+<section class="answer">
+<h2>年間維持費の目安</h2>
+<div aria-live="polite" aria-atomic="true"><output id="result"></output><p id="detail"></p></div>
+<noscript>自動計算にはJavaScriptを有効にしてください。</noscript>
+<a class="btn" href="../index.html#download-title">毎回の記録をフィドカで管理する</a>
+<small>愛車のこと、ぜんぶフィドカ。</small>
+</section>
+</div>
+<article><h2>計算方法と入力例</h2><strong>年間ガソリン代 ＋ 月の駐車場代 × 12 ＋ 年間の保険料・税金・整備費</strong><p>車検費用が2年で10万円なら年5万円を入力します。税金や保険との二重計上にご注意ください。ローン返済、購入代金、高速代などは含みません。</p>
+<p>表示額は円単位で丸めています。入力した数値はこのブラウザ内だけで計算します。</p></article>
+<nav aria-label="ほかの無料計算ツール">
+<a href="./gas-calculator.html">ガソリン代計算機</a>
+<a href="./economy-calculator.html">実燃費計算機</a>
+<a href="./split-calculator.html">ドライブ割り勘計算機</a>
+
+<a href="./detour-calculator.html">遠くの安いガソリンスタンドはお得？</a>
+<a href="./hybrid-calculator.html">ハイブリッド車とガソリン車の費用比較</a>
+<a href="./gas-cost-calculation.html">ガソリン代の計算ガイド</a>
+</nav>
+</main>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ドライブ割り勘計算機｜無料・登録不要 | フィドカ</title>
+<meta name="description" content="ガソリン代、高速代、駐車場代をまとめて、1円の端数まで分けられます。入力した数字はブラウザ内で計算します。">
+<link rel="canonical" href="https://fidoca.jp/guide/split-calculator.html">
+<link rel="icon" href="../fidoca-icon.png">
+<meta property="og:title" content="ドライブ割り勘計算機 | フィドカ">
+<meta property="og:description" content="ガソリン代、高速代、駐車場代をまとめて、1円の端数まで分けられます。">
+<meta property="og:url" content="https://fidoca.jp/guide/split-calculator.html">
+<meta property="og:image" content="https://fidoca.jp/assets/og-fidoca-v2.png">
+<link rel="stylesheet" href="../assets/home.css">
+<link rel="stylesheet" href="../assets/calculator.css">
+<script defer src="../assets/calculator.js"></script>
+</head>
+<body>
+<header class="site-header"><nav class="nav"><a class="brand" href="../index.html"><img alt="" src="../fidoca-icon.png" width="42" height="42">Fidoca</a><a href="./index.html">お役立ちガイド</a></nav></header>
+<main class="calc">
+<span class="kicker">フィドカの無料計算ツール</span>
+<h1>ドライブ割り勘計算機</h1>
+<p>ガソリン代、高速代、駐車場代をまとめて、1円の端数まで分けられます。</p>
+<div class="calculator">
+<form data-calculator="split" autocomplete="off">
+<label><span>走行距離（往復なら合計）</span><input type="number" required inputmode="decimal" min="0" max="1000000" step="0.1" value="120"><small>km</small></label>
+<label><span>燃費</span><input type="number" required inputmode="decimal" min="0.1" max="200" step="0.1" value="15"><small>km/L</small></label>
+<label><span>ガソリン単価</span><input type="number" required inputmode="numeric" min="1" max="999" step="1" value="165"><small>円/L</small></label>
+<label><span>高速代</span><input type="number" required inputmode="numeric" min="0" max="99999999" step="1" value="2000"><small>円</small></label>
+<label><span>駐車場代</span><input type="number" required inputmode="numeric" min="0" max="99999999" step="1" value="600"><small>円</small></label>
+<label><span>支払う人数</span><input type="number" required inputmode="numeric" min="1" max="100" step="1" value="4"><small>人</small></label>
+<button type="reset">入力例に戻す</button>
+</form>
+<section class="answer">
+<h2>1人あたりの基本額</h2>
+<div aria-live="polite" aria-atomic="true"><output id="result"></output><p id="detail"></p></div>
+<noscript>自動計算にはJavaScriptを有効にしてください。</noscript>
+<a class="btn" href="../index.html#download-title">毎回の記録をフィドカで管理する</a>
+<small>愛車のこと、ぜんぶフィドカ。</small>
+</section>
+</div>
+<article><h2>計算方法と入力例</h2><strong>（ガソリン代 ＋ 高速代 ＋ 駐車場代）÷ 支払う人数</strong><p>運転した人も払うときは人数に含めます。3,920円を4人で分けると1人980円です。割り切れないときは、端数分の人数だけ1円多く払います。</p>
+<p>表示額は円単位で丸めています。入力した数値はこのブラウザ内だけで計算します。</p></article>
+<nav aria-label="ほかの無料計算ツール">
+<a href="./gas-calculator.html">ガソリン代計算機</a>
+<a href="./economy-calculator.html">実燃費計算機</a>
+
+<a href="./annual-calculator.html">車の年間維持費シミュレーター</a>
+<a href="./detour-calculator.html">遠くの安いガソリンスタンドはお得？</a>
+<a href="./hybrid-calculator.html">ハイブリッド車とガソリン車の費用比較</a>
+<a href="./gas-cost-calculation.html">ガソリン代の計算ガイド</a>
+</nav>
+</main>
+</body>
+</html>

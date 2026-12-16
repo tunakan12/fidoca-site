@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>実燃費計算機｜無料・登録不要 | フィドカ</title>
+<meta name="description" content="満タン法で愛車の実燃費を計算します。途中で少しだけ給油した場合も使えます。入力した数字はブラウザ内で計算します。">
+<link rel="canonical" href="https://fidoca.jp/guide/economy-calculator.html">
+<link rel="icon" href="../fidoca-icon.png">
+<meta property="og:title" content="実燃費計算機 | フィドカ">
+<meta property="og:description" content="満タン法で愛車の実燃費を計算します。途中で少しだけ給油した場合も使えます。">
+<meta property="og:url" content="https://fidoca.jp/guide/economy-calculator.html">
+<meta property="og:image" content="https://fidoca.jp/assets/og-fidoca-v2.png">
+<link rel="stylesheet" href="../assets/home.css">
+<link rel="stylesheet" href="../assets/calculator.css">
+<script defer src="../assets/calculator.js"></script>
+</head>
+<body>
+<header class="site-header"><nav class="nav"><a class="brand" href="../index.html"><img alt="" src="../fidoca-icon.png" width="42" height="42">Fidoca</a><a href="./index.html">お役立ちガイド</a></nav></header>
+<main class="calc">
+<span class="kicker">フィドカの無料計算ツール</span>
+<h1>実燃費計算機</h1>
+<p>満タン法で愛車の実燃費を計算します。途中で少しだけ給油した場合も使えます。</p>
+<div class="calculator">
+<form data-calculator="economy" autocomplete="off">
+<label><span>前回満タン時の総走行距離</span><input type="number" required inputmode="decimal" min="0" max="9999999" step="0.1" value="10000"><small>km</small></label>
+<label><span>今回満タン時の総走行距離</span><input type="number" required inputmode="decimal" min="0" max="9999999" step="0.1" value="10500"><small>km</small></label>
+<label><span>前回の満タン後から今回までの給油量</span><input type="number" required inputmode="decimal" min="0.001" max="9999" step="0.001" value="40"><small>L</small></label>
+<button type="reset">入力例に戻す</button>
+</form>
+<section class="answer">
+<h2>今回の実燃費</h2>
+<div aria-live="polite" aria-atomic="true"><output id="result"></output><p id="detail"></p></div>
+<noscript>自動計算にはJavaScriptを有効にしてください。</noscript>
+<a class="btn" href="../index.html#download-title">毎回の記録をフィドカで管理する</a>
+<small>愛車のこと、ぜんぶフィドカ。</small>
+</section>
+</div>
+<article><h2>計算方法と入力例</h2><strong>（今回の総走行距離 − 前回の総走行距離）÷ 期間中の給油量</strong><p>最初の満タン時の給油量は含めません。途中で15L、今回の満タンで25L入れたら合計40Lです。500km走った場合の燃費は12.5km/Lです。</p>
+<p>入力した数値はこのブラウザ内だけで計算します。</p></article>
+<nav aria-label="ほかの無料計算ツール">
+<a href="./gas-calculator.html">ガソリン代計算機</a>
+
+<a href="./split-calculator.html">ドライブ割り勘計算機</a>
+<a href="./annual-calculator.html">車の年間維持費シミュレーター</a>
+<a href="./detour-calculator.html">遠くの安いガソリンスタンドはお得？</a>
+<a href="./hybrid-calculator.html">ハイブリッド車とガソリン車の費用比較</a>
+<a href="./gas-cost-calculation.html">ガソリン代の計算ガイド</a>
+</nav>
+</main>
+</body>
+</html>
