@@ -5,6 +5,30 @@
   const yen = n => Math.round(n).toLocaleString('ja-JP') + '円';
   const fuel = (km, efficiency, price) => km / efficiency * price;
   const calculators = {
+    maintenance([previous, current, parts, service]) {
+      if (current < previous) return ['—', '今回の総走行距離は前回と同じか、それより大きい値にしてください。'];
+      const km = (Math.round(current * 10) - Math.round(previous * 10)) / 10;
+      return [km.toLocaleString('ja-JP') + ' km', '今回の整備費は部品・オイル代と工賃などを合わせて' + yen(parts + service) + 'です。'];
+    },
+    custom([budget, parts, shipping, service, extras]) {
+      const total = parts + shipping + service + extras;
+      const diff = budget - total;
+      return [yen(total), diff === 0 ? '予算ぴったりです。' : diff > 0
+        ? '予算はあと' + yen(diff) + '残ります。' : '予算を' + yen(-diff) + '超えています。'];
+    },
+    fuelLog([firstKm, firstLiters, secondKm, secondLiters]) {
+      const ml = Math.round(firstLiters * 1000) + Math.round(secondLiters * 1000);
+      const deciKm = Math.round(firstKm * 10) + Math.round(secondKm * 10);
+      return [(deciKm * 100 / ml).toFixed(2) + ' km/L',
+        '1区間目は' + (firstKm / firstLiters).toFixed(2) + ' km/L、2区間目は' + (secondKm / secondLiters).toFixed(2) + ' km/L。合計' + deciKm / 10 + ' kmで' + ml / 1000 + ' L使いました。'];
+    },
+    wash([price, volume, used, other, count]) {
+      if (used > volume) return ['—', '1回に使う量はボトルの容量以下にしてください。'];
+      const soap = Math.round(price * used / volume);
+      const cost = soap + other;
+      const detail = price ? '洗剤は1回約' + yen(soap) + '、1本で約' + (volume / used).toLocaleString('ja-JP', { maximumFractionDigits: 1 }) + '回分。' : '';
+      return [yen(cost), detail + '月に' + count + '回なら月約' + yen(cost * count) + '、年間約' + yen(cost * count * 12) + 'です。'];
+    },
     gas([km, efficiency, price]) {
       const cost = fuel(km, efficiency, price);
       return [yen(cost), '消費量は約' + (km / efficiency).toFixed(2) + ' L。1 kmあたり約' + (price / efficiency).toFixed(1) + '円です。'];
@@ -50,4 +74,21 @@
   form.addEventListener('input', update);
   form.addEventListener('reset', () => setTimeout(update, 0));
   update();
+
+  const copy = document.querySelector('[data-copy]');
+  if (copy) {
+    const template = document.querySelector('#template');
+    const status = document.querySelector('.record-memo [role="status"]');
+    copy.hidden = false;
+    copy.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(template.textContent);
+        status.textContent = 'コピーしました。';
+      } catch {
+        const selection = window.getSelection();
+        selection.selectAllChildren(template);
+        status.textContent = '選択したひな形を手動でコピーしてください。';
+      }
+    });
+  }
 })();

@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://fidoca.jp/guide/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -108,4 +108,8 @@
   <url><loc>https://fidoca.jp/guide/annual-calculator.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://fidoca.jp/guide/detour-calculator.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://fidoca.jp/guide/hybrid-calculator.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://fidoca.jp/guide/maintenance-log.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://fidoca.jp/guide/custom-cost.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://fidoca.jp/guide/fuel-log.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://fidoca.jp/guide/wash-log.html</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>

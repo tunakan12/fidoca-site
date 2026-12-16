@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>燃費記録の付け方｜給油2回分の平均燃費を計算して変化を読む | フィドカ</title>
+<meta name="description" content="燃費記録で残す項目と、走った距離が違う2区間の平均燃費の求め方を解説します。走行距離と給油量から区間別・合計の実燃費を無料で計算。給油メモのひな形も使えます。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#07584f">
+<link rel="canonical" href="https://fidoca.jp/guide/fuel-log.html">
+<link rel="icon" href="../fidoca-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="フィドカ">
+<meta property="og:title" content="燃費記録の付け方｜給油2回分の平均燃費を計算して変化を読む">
+<meta property="og:description" content="燃費記録で残す項目と、走った距離が違う2区間の平均燃費の求め方を解説します。走行距離と給油量から区間別・合計の実燃費を無料で計算。給油メモのひな形も使えます。">
+<meta property="og:url" content="https://fidoca.jp/guide/fuel-log.html">
+<meta property="og:image" content="https://fidoca.jp/assets/guide/fuel-log.webp">
+<meta property="og:image:alt" content="停車中の車のメーターと手元の給油レシート">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "燃費記録の付け方｜給油2回分の平均燃費を計算して変化を読む",
+      "description": "燃費記録で残す項目と、走った距離が違う2区間の平均燃費の求め方を解説します。走行距離と給油量から区間別・合計の実燃費を無料で計算。給油メモのひな形も使えます。",
+      "mainEntityOfPage": "https://fidoca.jp/guide/fuel-log.html",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "image": "https://fidoca.jp/assets/guide/fuel-log.webp",
+      "author": {
+        "@type": "Organization",
+        "name": "フィドカ",
+        "url": "https://fidoca.jp/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "フィドカ",
+          "item": "https://fidoca.jp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "お役立ちガイド",
+          "item": "https://fidoca.jp/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "燃費記録の付け方と平均燃費の計算",
+          "item": "https://fidoca.jp/guide/fuel-log.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="../assets/home.css?v=20261217-1">
+<link rel="stylesheet" href="../assets/calculator.css?v=20261217-3">
+<script defer src="../assets/calculator.js?v=20261217-3"></script>
+</head>
+<body>
+<header class="site-header"><nav class="nav" aria-label="サイト内ナビゲーション"><a class="brand" href="../index.html"><img alt="" src="../fidoca-icon.png" width="42" height="42">Fidoca</a><a href="./index.html#records">愛車の記録ガイド</a></nav></header>
+<main class="calc">
+<header class="calc-intro">
+  <div>
+    <span class="kicker">燃費・給油　／　無料計算ツール付き</span>
+    <h1>燃費記録の付け方と<wbr>平均燃費の計算</h1>
+    <p>「前はリッター15kmだったのに、今回は12km。最近、燃費が落ちた？」そんなときは、何km走って何L使ったかを見比べてみましょう。満タンから満タンまでの記録を2区間分まとめて計算できます。</p>
+  </div>
+  <img src="../assets/guide/fuel-log.webp" alt="停車中の車のメーターと手元の給油レシート" width="1200" height="800" fetchpriority="high">
+</header>
+<div class="calculator" id="calculator">
+<form data-calculator="fuelLog" autocomplete="off">
+<label><span>1区間目に走った距離</span><input type="number" required inputmode="decimal" min="0.1" max="9999999" step="0.1" value="450"><small>km</small></label>
+<label><span>1区間目の給油量</span><input type="number" required inputmode="decimal" min="0.001" max="9999" step="0.001" value="30"><small>L</small></label>
+<label><span>2区間目に走った距離</span><input type="number" required inputmode="decimal" min="0.1" max="9999999" step="0.1" value="240"><small>km</small></label>
+<label><span>2区間目の給油量</span><input type="number" required inputmode="decimal" min="0.001" max="9999" step="0.001" value="20"><small>L</small></label>
+<button type="reset">入力例に戻す</button>
+</form>
+<section class="answer">
+<h2>2区間を合わせた平均燃費</h2>
+<div aria-live="polite" aria-atomic="true"><output id="result"></output><p id="detail"></p></div>
+<noscript>自動計算にはJavaScriptを有効にしてください。</noscript>
+<a class="btn" href="#fidoca">フィドカで燃費の推移を見る</a>
+</section>
+</div>
+<p class="calc-note">数字を変えると自動で再計算します。入力した数値はこのブラウザ内だけで計算します。</p>
+
+<div class="reading">
+<nav class="contents" aria-label="この記事の目次">
+  <h2>この記事の目次</h2>
+  <ol>
+    <li><a href="#method">給油した日に、何を残せばいい？</a></li>
+    <li><a href="#examples">15km/Lと12km/L、平均は13.5km/L？</a></li>
+    <li><a href="#tips">燃費が変わった日のメモを読み返す</a></li>
+    <li><a href="#memo">記録用のひな形</a></li>
+    <li><a href="#questions">よくある質問</a></li>
+  </ol>
+  <a href="#calculator">↑ 計算機に戻る</a>
+</nav>
+<article aria-labelledby="method">
+<p class="byline">編集　フィドカ　｜　<time datetime="2026-12-17">2026年12月17日</time></p>
+<section>
+<h2 id="method">給油した日に、何を残せばいい？</h2>
+<p class="formula">日付・総走行距離・給油量・満タンにしたかどうか。この4つが次の計算に役立ちます。</p>
+<p>給油レシートには何L入れたか、いくら支払ったかが印字されています。あとで思い出しにくいのは、そのときのメーターの数字。給油を終えて出発する前に、総走行距離（ODO）を控えておくと、トリップメーターをリセットし忘れても距離がわかります。</p>
+<p>初日は満タンにして、その日の距離を出発点にします。次に満タンにしたら1区間分、もう一度満タンにしたら2区間分の記録がそろいます。記録がまだ1区間分なら、<a href="./economy-calculator.html">満タン法の実燃費計算機</a>で最初の燃費を出せます。</p>
+</section>
+
+<section>
+<h2 id="examples">15km/Lと12km/L、平均は13.5km/L？</h2>
+<table>
+  <caption>3回の満タン給油から2区間の距離を求める例</caption>
+  <thead><tr><th scope="col">満タンの日</th><th scope="col">総走行距離</th><th scope="col">給油量</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">10月5日</th><td>18,000km</td><td>起点</td></tr>
+    <tr><th scope="row">10月26日</th><td>18,450km</td><td>30L</td></tr>
+    <tr><th scope="row">11月9日</th><td>18,690km</td><td>20L</td></tr>
+  </tbody>
+</table>
+<p>10月26日までに走った450kmを30Lで割ると15km/L。次の240kmを20Lで割ると12km/Lです。2つの燃費を足して2で割ると13.5km/Lになりますが、今回は区間ごとに使った燃料の量が違います。</p>
+<p>そこで、距離を足した690kmを、給油量を足した50Lで割ります。2区間の平均は<strong>13.8km/L</strong>。燃費がよかった最初の区間で、より多くの燃料を使った分が反映されます。</p>
+</section>
+
+<section>
+<h2 id="tips">燃費が変わった日のメモを読み返す</h2>
+<p>例えば最初の区間のメモは「週末に高速道路で帰省」、次の区間は「買い物と送迎が中心」。同じ車でも使い方が違ったとわかれば、次に比べる相手を選べます。送迎中心の週がほかにもあれば、そのときの燃費を見てみましょう。</p>
+<p>記録が1回だけ極端に良かったり悪かったりしたときは、途中で少しだけ入れた分が抜けていないか、給油量の小数点がずれていないかも確認します。短いメモとレシートがあると、入力の間違いも探しやすくなります。</p>
+</section>
+
+<section class="record-memo">
+<h2 id="memo">給油メモのひな形</h2>
+<p>ひな形をコピーして、スマホのメモ帳などに貼り付けて使えます。</p>
+<pre id="template">給油日
+総走行距離　 km
+給油量　 L／満タン・途中給油
+単価　 円/L／支払額　 円
+今回よく走った道・車の使い方</pre>
+<button type="button" data-copy hidden>ひな形をコピー</button>
+<span role="status"></span>
+</section>
+
+<section>
+<h2 id="questions">よくある質問</h2>
+<details>
+  <summary>途中で10Lだけ入れた場合は？</summary>
+  <p>次に満タンにするまでが同じ区間です。途中で10L、次の満タンで20L入れたら、その区間の給油量は30Lです。距離は前の満タンから次の満タンまでを使います。</p>
+</details>
+<details>
+  <summary>2区間の間で月が変わったら？</summary>
+  <p>満タンの日を境に計算して構いません。例えば10月5日から11月9日までの値なら、10月分と書かずにその期間を記録に添えます。</p>
+</details>
+<details>
+  <summary>ガソリン代が増えたら燃費が落ちたということ？</summary>
+  <p>単価や走った距離が変わっても支払額は増えます。まずは同じ期間の走行距離、給油量、1Lあたりの単価を分けて見てみましょう。</p>
+</details>
+</section>
+
+<section class="app-tip" id="fidoca">
+<h2>給油のたびに、燃費グラフを更新</h2>
+<p>フィドカで満タンかどうかを記録しておくと、途中給油も含めて実燃費を自動計算します。レシートの読み取りで給油量や金額を入力し、燃費の変化をグラフで振り返れます。</p>
+<div class="guide-screens"><figure><img src="../assets/guide/fuel-input.webp" alt="フィドカの給油入力画面。総走行距離、給油量、金額、満タンを確認して保存する" width="598" height="1300" loading="lazy"><figcaption>レシートの内容と走行距離を確認して保存</figcaption></figure><figure><img src="../assets/guide/fuel-graph.webp" alt="フィドカの燃費グラフ画面。給油記録から計算した実燃費の推移を表示" width="598" height="1300" loading="lazy"><figcaption>記録した給油から実燃費の変化を確認</figcaption></figure></div>
+<a href="./fuel-economy-app.html">燃費管理アプリの選び方 →</a>
+<div class="store-badges"><a class="badge-link" href="https://apps.apple.com/jp/app/%E3%83%95%E3%82%A3%E3%83%89%E3%82%AB/id6781597740" target="_blank" rel="noopener noreferrer"><img class="badge-img" src="../assets/badges/app-store-ja.svg" alt="App Storeからダウンロード" width="147" height="54" loading="lazy"></a><a class="badge-link" href="https://play.google.com/store/apps/details?id=com.shimasaki.fidoca&amp;hl=ja" target="_blank" rel="noopener noreferrer"><img class="badge-img badge-play" src="../assets/badges/google-play-ja.png" alt="Google Playで手に入れよう" width="182" height="54" loading="lazy"></a></div>
+<a href="../app/">ブラウザでフィドカを開く</a>
+</section>
+<a class="back" href="#calculator">↑ 計算機に戻る</a>
+</article>
+</div>
+<nav class="related" aria-label="関連する計算ツールとガイド">
+<h2>関連する計算ツールとガイド</h2>
+<a href="./maintenance-log.html">車の整備記録の付け方</a>
+<a href="./custom-cost.html">車のカスタム費用シミュレーター</a>
+<a href="./wash-log.html">洗車記録の付け方と洗車代の計算</a>
+<a href="./annual-calculator.html">車の年間維持費シミュレーター</a>
+<a href="./economy-calculator.html">実燃費計算機</a>
+<a href="./index.html#calculators">計算ツール一覧</a>
+</nav>
+</main>
+</body>
+</html>

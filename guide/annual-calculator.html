@@ -3,25 +3,82 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>車の年間維持費シミュレーター｜無料・登録不要 | フィドカ</title>
-<meta name="description" content="ガソリン代、駐車場代、保険、税金、整備費から年間の維持費と月平均を試算します。入力した数字はブラウザ内で計算します。">
+<title>車の年間維持費シミュレーター｜ガソリン代・車検・保険を月額に換算 | フィドカ</title>
+<meta name="description" content="車の年間維持費と月平均を無料でシミュレーション。走行距離、燃費、ガソリン単価、駐車場代、保険料、税金、整備・車検費用を使い、年間1万km走る例で内訳と年換算の方法を解説します。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#07584f">
 <link rel="canonical" href="https://fidoca.jp/guide/annual-calculator.html">
 <link rel="icon" href="../fidoca-icon.png">
-<meta property="og:title" content="車の年間維持費シミュレーター | フィドカ">
-<meta property="og:description" content="ガソリン代、駐車場代、保険、税金、整備費から年間の維持費と月平均を試算します。">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="フィドカ">
+<meta property="og:title" content="車の年間維持費シミュレーター｜ガソリン代・車検・保険を月額に換算">
+<meta property="og:description" content="車の年間維持費と月平均を無料でシミュレーション。走行距離、燃費、ガソリン単価、駐車場代、保険料、税金、整備・車検費用を使い、年間1万km走る例で内訳と年換算の方法を解説します。">
 <meta property="og:url" content="https://fidoca.jp/guide/annual-calculator.html">
-<meta property="og:image" content="https://fidoca.jp/assets/og-fidoca-v2.png">
-<link rel="stylesheet" href="../assets/home.css">
-<link rel="stylesheet" href="../assets/calculator.css">
+<meta property="og:image" content="https://fidoca.jp/assets/guide/annual-calculator.webp">
+<meta property="og:image:alt" content="駐車場の白い車を背景に、窓辺のテーブルに並ぶ車の鍵と電卓と家計簿">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "車の年間維持費シミュレーター｜ガソリン代・車検・保険を月額に換算",
+      "description": "車の年間維持費と月平均を無料でシミュレーション。走行距離、燃費、ガソリン単価、駐車場代、保険料、税金、整備・車検費用を使い、年間1万km走る例で内訳と年換算の方法を解説します。",
+      "mainEntityOfPage": "https://fidoca.jp/guide/annual-calculator.html",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "image": "https://fidoca.jp/assets/guide/annual-calculator.webp",
+      "author": {
+        "@type": "Organization",
+        "name": "フィドカ",
+        "url": "https://fidoca.jp/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "フィドカ",
+          "item": "https://fidoca.jp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "お役立ちガイド",
+          "item": "https://fidoca.jp/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "車の年間維持費シミュレーター",
+          "item": "https://fidoca.jp/guide/annual-calculator.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="../assets/home.css?v=20261217-1">
+<link rel="stylesheet" href="../assets/calculator.css?v=20261217-2">
 <script defer src="../assets/calculator.js"></script>
 </head>
 <body>
-<header class="site-header"><nav class="nav"><a class="brand" href="../index.html"><img alt="" src="../fidoca-icon.png" width="42" height="42">Fidoca</a><a href="./index.html">お役立ちガイド</a></nav></header>
+<header class="site-header"><nav class="nav" aria-label="サイト内ナビゲーション"><a class="brand" href="../index.html"><img alt="" src="../fidoca-icon.png" width="42" height="42">Fidoca</a><a href="./index.html#calculators">計算ツール一覧</a></nav></header>
 <main class="calc">
-<span class="kicker">フィドカの無料計算ツール</span>
-<h1>車の年間維持費シミュレーター</h1>
-<p>ガソリン代、駐車場代、保険、税金、整備費から年間の維持費と月平均を試算します。</p>
-<div class="calculator">
+<header class="calc-intro">
+  <div>
+    <span class="kicker">無料計算ツール・登録不要</span>
+    <h1>車の年間維持費<wbr>シミュレーター</h1>
+    <p>ガソリン代と駐車場代に、車検や保険の支払いを加えると、ひと月いくらでしょうか。年に数回の出費もまとめて、年間の合計と月平均を試算できます。</p>
+  </div>
+  <img src="../assets/guide/annual-calculator.webp" alt="駐車場の白い車を背景に、窓辺のテーブルに並ぶ車の鍵と電卓と家計簿" width="1200" height="800" fetchpriority="high">
+</header>
+<div class="calculator" id="calculator">
 <form data-calculator="annual" autocomplete="off">
 <label><span>年間走行距離</span><input type="number" required inputmode="numeric" min="0" max="1000000" step="1" value="10000"><small>km</small></label>
 <label><span>燃費</span><input type="number" required inputmode="decimal" min="0.1" max="200" step="0.1" value="15"><small>km/L</small></label>
@@ -36,17 +93,85 @@
 <h2>年間維持費の目安</h2>
 <div aria-live="polite" aria-atomic="true"><output id="result"></output><p id="detail"></p></div>
 <noscript>自動計算にはJavaScriptを有効にしてください。</noscript>
-<a class="btn" href="../index.html#download-title">毎回の記録をフィドカで管理する</a>
-<small>愛車のこと、ぜんぶフィドカ。</small>
+<a class="btn" href="#fidoca">フィドカで車の支出をまとめる</a>
 </section>
 </div>
-<article><h2>計算方法と入力例</h2><strong>年間ガソリン代 ＋ 月の駐車場代 × 12 ＋ 年間の保険料・税金・整備費</strong><p>車検費用が2年で10万円なら年5万円を入力します。税金や保険との二重計上にご注意ください。ローン返済、購入代金、高速代などは含みません。</p>
-<p>表示額は円単位で丸めています。入力した数値はこのブラウザ内だけで計算します。</p></article>
-<nav aria-label="ほかの無料計算ツール">
+<p class="calc-note">数字を変えると自動で再計算します。入力した数値はこのブラウザ内だけで計算します。</p>
+
+<div class="reading">
+<nav class="contents" aria-label="この記事の目次">
+  <h2>この記事の目次</h2>
+  <ol>
+    <li><a href="#method">年間1万km走ると、車の維持費はいくら？</a></li>
+    <li><a href="#examples">年間34万6,000円の内訳を見てみよう</a></li>
+    <li><a href="#tips">車検の請求書はどこまで足す？</a></li>
+    <li><a href="#questions">よくある質問</a></li>
+  </ol>
+  <a href="#calculator">↑ 計算機に戻る</a>
+</nav>
+<article aria-labelledby="method">
+<p class="byline">編集　フィドカ　｜　<time datetime="2026-12-17">2026年12月17日</time></p>
+<section>
+<h2 id="method">年間1万km走ると、車の維持費はいくら？</h2>
+<p class="formula">年間維持費 ＝ 年間の燃料代 ＋ 月極駐車場代 × 12 ＋ 年間の保険料・税金・整備費</p>
+<p>まず、給油のたびに払うガソリン代を1年分にそろえます。年間1万kmを燃費15km/L、単価165円/Lで走る例では、1万 ÷ 15 × 165で年間11万円。駐車場が月8,000円なら、12か月で9万6,000円です。</p>
+<p>この2つだけで毎月の負担は平均約1万7,167円。ここに保険や税金、車検などを足すと、月平均は<strong>約2万8,833円</strong>になります。毎月の引き落としに出てこない費用が、月に約1万1,667円ある計算です。</p>
+</section>
+
+<section>
+<h2 id="examples">年間34万6,000円の内訳を見てみよう</h2>
+<table>
+  <caption>入力例の費用を1年分にそろえた試算（相場ではありません）</caption>
+  <thead><tr><th scope="col">費目</th><th scope="col">計算のもと</th><th scope="col">年額</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">ガソリン代</th><td>年間1万km</td><td>110,000円</td></tr>
+    <tr><th scope="row">駐車場代</th><td>月8,000円</td><td>96,000円</td></tr>
+    <tr><th scope="row">保険料</th><td>年払い</td><td>60,000円</td></tr>
+    <tr><th scope="row">税金</th><td>年額</td><td>30,000円</td></tr>
+    <tr><th scope="row">整備・車検</th><td>2年で10万円</td><td>50,000円</td></tr>
+    <tr><th scope="row">合計</th><td>1年分</td><td>346,000円</td></tr>
+  </tbody>
+</table>
+<p>例えば引っ越しで月8,000円の駐車場が不要になるなら、年間の合計は25万円です。駐車場代の欄だけを「0」にしてみると、ほかの条件を変えずに月々の差を確認できます。</p>
+</section>
+
+<section>
+<h2 id="tips">車検の請求書はどこまで足す？</h2>
+<p>2年分として払った費用が10万円なら、年換算は5万円。さらに毎年のオイル交換代が6,000円かかり、車検代に含まれていなければ、「整備・車検費用」には合計5万6,000円を入れます。</p>
+<p>車検の明細に保険料や税金が含まれていることもあります。その分をすでに保険料や税金の欄に入れている場合は、<strong>重なる金額を明細の合計から引いて</strong>、残りを年数で割ってください。月平均と、実際に請求が来る月の支払額も分けて考えましょう。</p>
+</section>
+
+<section>
+<h2 id="questions">よくある質問</h2>
+<details>
+  <summary>車の購入代金やローンは含まれますか？</summary>
+  <p>この計算には購入代金、ローン返済、車の価値の下落、高速代や外出先の駐車料金などは含みません。毎月の支払いを確認するなら、結果の月平均に月々の返済額などを別途足してください。</p>
+</details>
+<details>
+  <summary>年間走行距離がわからないときは？</summary>
+  <p>点検の明細などに残っている1年前の総走行距離を、今のメーターの数字から引いてみてください。これから車を持つ場合は、通勤の往復距離に年間の出勤日数を掛け、休日に走る分を足すと見積もれます。</p>
+</details>
+<details>
+  <summary>軽自動車でも使えますか？</summary>
+  <p>使えます。入力例は特定の車種を想定した金額ではありません。お手元の見積書や納付書を見ながら、保険料や税金を自分の車の金額に置き換えてください。</p>
+</details>
+</section>
+
+<section class="app-tip" id="fidoca">
+<h2>見積もった維持費と、実際の支出を比べる</h2>
+<p>フィドカに給油代や整備費、車検、保険、税金を記録すると、月別・年別のレポートで支出を振り返れます。次の年の見積もりには、今年の記録をそのまま役立てられます。</p>
+<a href="./car-expense-app.html">車の維持費を記録するときのポイント →</a>
+<div class="store-badges"><a class="badge-link" href="https://apps.apple.com/jp/app/%E3%83%95%E3%82%A3%E3%83%89%E3%82%AB/id6781597740" target="_blank" rel="noopener noreferrer"><img class="badge-img" src="../assets/badges/app-store-ja.svg" alt="App Storeからダウンロード" width="147" height="54" loading="lazy"></a><a class="badge-link" href="https://play.google.com/store/apps/details?id=com.shimasaki.fidoca&amp;hl=ja" target="_blank" rel="noopener noreferrer"><img class="badge-img badge-play" src="../assets/badges/google-play-ja.png" alt="Google Playで手に入れよう" width="182" height="54" loading="lazy"></a></div>
+<a href="../app/">ブラウザでフィドカを開く</a>
+</section>
+<a class="back" href="#calculator">↑ 計算機に戻る</a>
+</article>
+</div>
+<nav class="related" aria-label="関連する計算ツールとガイド">
+<h2>関連する計算ツールとガイド</h2>
 <a href="./gas-calculator.html">ガソリン代計算機</a>
 <a href="./economy-calculator.html">実燃費計算機</a>
 <a href="./split-calculator.html">ドライブ割り勘計算機</a>
-
 <a href="./detour-calculator.html">遠くの安いガソリンスタンドはお得？</a>
 <a href="./hybrid-calculator.html">ハイブリッド車とガソリン車の費用比較</a>
 <a href="./gas-cost-calculation.html">ガソリン代の計算ガイド</a>

@@ -3,25 +3,82 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ドライブ割り勘計算機｜無料・登録不要 | フィドカ</title>
-<meta name="description" content="ガソリン代、高速代、駐車場代をまとめて、1円の端数まで分けられます。入力した数字はブラウザ内で計算します。">
+<title>ドライブ割り勘計算機｜ガソリン代・高速代・駐車場代を人数で精算 | フィドカ</title>
+<meta name="description" content="ドライブのガソリン代・高速代・駐車場代を合算して1人あたりの負担額を無料で計算。運転手を除く場合、端数の分け方、友達が駐車場代を立て替えたときの精算例を紹介します。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#07584f">
 <link rel="canonical" href="https://fidoca.jp/guide/split-calculator.html">
 <link rel="icon" href="../fidoca-icon.png">
-<meta property="og:title" content="ドライブ割り勘計算機 | フィドカ">
-<meta property="og:description" content="ガソリン代、高速代、駐車場代をまとめて、1円の端数まで分けられます。">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="フィドカ">
+<meta property="og:title" content="ドライブ割り勘計算機｜ガソリン代・高速代・駐車場代を人数で精算">
+<meta property="og:description" content="ドライブのガソリン代・高速代・駐車場代を合算して1人あたりの負担額を無料で計算。運転手を除く場合、端数の分け方、友達が駐車場代を立て替えたときの精算例を紹介します。">
 <meta property="og:url" content="https://fidoca.jp/guide/split-calculator.html">
-<meta property="og:image" content="https://fidoca.jp/assets/og-fidoca-v2.png">
-<link rel="stylesheet" href="../assets/home.css">
-<link rel="stylesheet" href="../assets/calculator.css">
+<meta property="og:image" content="https://fidoca.jp/assets/guide/split-calculator.webp">
+<meta property="og:image:alt" content="湖畔に停めた車のそばでスマホを囲む4人の友人">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "ドライブ割り勘計算機｜ガソリン代・高速代・駐車場代を人数で精算",
+      "description": "ドライブのガソリン代・高速代・駐車場代を合算して1人あたりの負担額を無料で計算。運転手を除く場合、端数の分け方、友達が駐車場代を立て替えたときの精算例を紹介します。",
+      "mainEntityOfPage": "https://fidoca.jp/guide/split-calculator.html",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "image": "https://fidoca.jp/assets/guide/split-calculator.webp",
+      "author": {
+        "@type": "Organization",
+        "name": "フィドカ",
+        "url": "https://fidoca.jp/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "フィドカ",
+          "item": "https://fidoca.jp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "お役立ちガイド",
+          "item": "https://fidoca.jp/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ドライブ割り勘計算機",
+          "item": "https://fidoca.jp/guide/split-calculator.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="../assets/home.css?v=20261217-1">
+<link rel="stylesheet" href="../assets/calculator.css?v=20261217-2">
 <script defer src="../assets/calculator.js"></script>
 </head>
 <body>
-<header class="site-header"><nav class="nav"><a class="brand" href="../index.html"><img alt="" src="../fidoca-icon.png" width="42" height="42">Fidoca</a><a href="./index.html">お役立ちガイド</a></nav></header>
+<header class="site-header"><nav class="nav" aria-label="サイト内ナビゲーション"><a class="brand" href="../index.html"><img alt="" src="../fidoca-icon.png" width="42" height="42">Fidoca</a><a href="./index.html#calculators">計算ツール一覧</a></nav></header>
 <main class="calc">
-<span class="kicker">フィドカの無料計算ツール</span>
-<h1>ドライブ割り勘計算機</h1>
-<p>ガソリン代、高速代、駐車場代をまとめて、1円の端数まで分けられます。</p>
-<div class="calculator">
+<header class="calc-intro">
+  <div>
+    <span class="kicker">無料計算ツール・登録不要</span>
+    <h1>ドライブ割り勘計算機</h1>
+    <p>「今日は私が車を出すね。帰りにみんなで精算しよう」そんな日のために、ガソリン代と高速代、駐車場代をまとめて計算。割り切れないときも、誰がいくら払えばいいかがわかります。</p>
+  </div>
+  <img src="../assets/guide/split-calculator.webp" alt="湖畔に停めた車のそばでスマホを囲む4人の友人" width="1200" height="800" fetchpriority="high">
+</header>
+<div class="calculator" id="calculator">
 <form data-calculator="split" autocomplete="off">
 <label><span>走行距離（往復なら合計）</span><input type="number" required inputmode="decimal" min="0" max="1000000" step="0.1" value="120"><small>km</small></label>
 <label><span>燃費</span><input type="number" required inputmode="decimal" min="0.1" max="200" step="0.1" value="15"><small>km/L</small></label>
@@ -35,16 +92,82 @@
 <h2>1人あたりの基本額</h2>
 <div aria-live="polite" aria-atomic="true"><output id="result"></output><p id="detail"></p></div>
 <noscript>自動計算にはJavaScriptを有効にしてください。</noscript>
-<a class="btn" href="../index.html#download-title">毎回の記録をフィドカで管理する</a>
-<small>愛車のこと、ぜんぶフィドカ。</small>
+<a class="btn" href="#fidoca">フィドカにドライブの距離を残す</a>
 </section>
 </div>
-<article><h2>計算方法と入力例</h2><strong>（ガソリン代 ＋ 高速代 ＋ 駐車場代）÷ 支払う人数</strong><p>運転した人も払うときは人数に含めます。3,920円を4人で分けると1人980円です。割り切れないときは、端数分の人数だけ1円多く払います。</p>
-<p>表示額は円単位で丸めています。入力した数値はこのブラウザ内だけで計算します。</p></article>
-<nav aria-label="ほかの無料計算ツール">
+<p class="calc-note">数字を変えると自動で再計算します。入力した数値はこのブラウザ内だけで計算します。</p>
+
+<div class="reading">
+<nav class="contents" aria-label="この記事の目次">
+  <h2>この記事の目次</h2>
+  <ol>
+    <li><a href="#method">4人で出かけた日の交通費を精算しよう</a></li>
+    <li><a href="#examples">運転手を除くと、端数はどう分ける？</a></li>
+    <li><a href="#tips">駐車場代だけ友達が立て替えた場合</a></li>
+    <li><a href="#questions">よくある質問</a></li>
+  </ol>
+  <a href="#calculator">↑ 計算機に戻る</a>
+</nav>
+<article aria-labelledby="method">
+<p class="byline">編集　フィドカ　｜　<time datetime="2026-12-17">2026年12月17日</time></p>
+<section>
+<h2 id="method">4人で出かけた日の交通費を精算しよう</h2>
+<p class="formula">1人分 ＝（ガソリン代 ＋ 高速代 ＋ 駐車場代）÷ 支払う人数</p>
+<p>湖までの往復と、途中の寄り道を合わせて120km。燃費15km/L、単価165円/Lなら、使ったガソリンは8Lで1,320円です。往復の高速代2,000円と現地の駐車場代600円を足すと、交通費は<strong>合計3,920円</strong>になります。</p>
+<p>運転手を含む4人で分けるなら、1人980円。運転のお礼に同乗者だけで払うなら、計算機の「支払う人数」を3人に変えてみてください。乗った人数と支払う人数が違うときは、ここがポイントです。</p>
+</section>
+
+<section>
+<h2 id="examples">運転手を除くと、端数はどう分ける？</h2>
+<table>
+  <caption>合計3,920円を1円単位で分ける例</caption>
+  <thead><tr><th scope="col">支払う人数</th><th scope="col">1人あたり</th><th scope="col">人数の内訳</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">2人</th><td>1,960円</td><td>全員</td></tr>
+    <tr><th scope="row">3人</th><td>1,307円</td><td>2人</td></tr>
+    <tr><th scope="row">3人</th><td>1,306円</td><td>残り1人</td></tr>
+    <tr><th scope="row">4人</th><td>980円</td><td>全員</td></tr>
+  </tbody>
+</table>
+<p>3,920円を3人で割ると、1人1,306円で2円余ります。2人が1円ずつ多く払えば、立て替えた人が受け取る合計もちょうど3,920円。グループに「1,307円が2人、1,306円が1人」と内訳を送っておくと、あとで確認できます。</p>
+</section>
+
+<section>
+<h2 id="tips">駐車場代だけ友達が立て替えた場合</h2>
+<p>先ほどの4人で、運転手がガソリン代と高速代を払い、助手席の友達が駐車場代600円を出したとします。駐車場代も含めて割り勘にしたあと、<strong>その人の負担額から支払い済みの分を引きます</strong>。</p>
+<p>助手席の友達が運転手に渡すのは980円 − 600円で380円。後ろの2人はそれぞれ980円を渡します。運転手が受け取るのは計2,340円。立て替えた3,320円から引くと、運転手の負担も980円になります。</p>
+</section>
+
+<section>
+<h2 id="questions">よくある質問</h2>
+<details>
+  <summary>帰りに満タンにした金額で割ってもいい？</summary>
+  <p>出発時も満タンで、帰りまでほかに給油していなければ、その日の使用分の目安になります。出発前からタンクが減っていた場合は、走った距離と燃費から出すと前の日の分を含めずに済みます。</p>
+</details>
+<details>
+  <summary>高速道路を使わなかったときは？</summary>
+  <p>高速代に「0」を入力します。無料の駐車場を利用した場合も駐車場代を「0」にしてください。両方を0にするとガソリン代だけを割り勘にできます。</p>
+</details>
+<details>
+  <summary>途中で合流した人がいるときは？</summary>
+  <p>合流の前後で区間を分け、距離と費用、支払う人数を区間ごとに入力します。両方の区間に乗った人はそれぞれの負担額を足してください。</p>
+</details>
+</section>
+
+<section class="app-tip" id="fidoca">
+<h2>帰り道に「何km走ったっけ？」と迷わないために</h2>
+<p>フィドカのドライブ記録に距離と写真を残しておくと、精算のときにその日の移動を振り返れます。給油記録から計算した実燃費も、次の割り勘に使えます。</p>
+<a href="./drive-log-app.html">ドライブの走行ログでできること →</a>
+<div class="store-badges"><a class="badge-link" href="https://apps.apple.com/jp/app/%E3%83%95%E3%82%A3%E3%83%89%E3%82%AB/id6781597740" target="_blank" rel="noopener noreferrer"><img class="badge-img" src="../assets/badges/app-store-ja.svg" alt="App Storeからダウンロード" width="147" height="54" loading="lazy"></a><a class="badge-link" href="https://play.google.com/store/apps/details?id=com.shimasaki.fidoca&amp;hl=ja" target="_blank" rel="noopener noreferrer"><img class="badge-img badge-play" src="../assets/badges/google-play-ja.png" alt="Google Playで手に入れよう" width="182" height="54" loading="lazy"></a></div>
+<a href="../app/">ブラウザでフィドカを開く</a>
+</section>
+<a class="back" href="#calculator">↑ 計算機に戻る</a>
+</article>
+</div>
+<nav class="related" aria-label="関連する計算ツールとガイド">
+<h2>関連する計算ツールとガイド</h2>
 <a href="./gas-calculator.html">ガソリン代計算機</a>
 <a href="./economy-calculator.html">実燃費計算機</a>
-
 <a href="./annual-calculator.html">車の年間維持費シミュレーター</a>
 <a href="./detour-calculator.html">遠くの安いガソリンスタンドはお得？</a>
 <a href="./hybrid-calculator.html">ハイブリッド車とガソリン車の費用比較</a>

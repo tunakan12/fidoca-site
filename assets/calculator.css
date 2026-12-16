@@ -1,30 +1,93 @@
 .nav { justify-content: space-between; font-size: 14px; font-weight: bold }
-.calc { width: min(980px, 92%); margin: clamp(32px,6vw,76px) auto; color: var(--ink); line-height: 1.75; }
-.calc h1 { font-size: clamp(26px,4vw,42px); line-height: 1.35; margin: 12px 0; letter-spacing: -.03em; text-wrap: balance }
-.calc h2 { font-size: 18px; margin-bottom: 12px }
-.kicker,.calc nav a,.calc strong { color: var(--green); font-weight: 700 }
-.calc p { color: var(--ink-soft); margin: 10px 0 }
-.calculator { display:grid; grid-template-columns: 1.1fr 1fr; margin: 32px 0; background:white; box-shadow: var(--shadow-md); border-radius: 26px; overflow: hidden; }
+.calc { width: min(1040px, 92%); margin: clamp(28px,4vw,54px) auto 72px; color: var(--ink); line-height: 1.85; }
+.calc [id] { scroll-margin-top: 96px }
+.calc h1 { font-size: clamp(30px,3.5vw,42px); line-height: 1.35; margin: 10px 0 14px; letter-spacing: -.03em; word-break: keep-all; overflow-wrap: anywhere; text-wrap: balance }
+.calc h2 { font-size: 18px; margin-bottom: 12px; line-height: 1.55 }
+.calc p { color: var(--ink-soft) }
+.calc strong,.calc article a,.calc nav a:hover { color: var(--green-deep); font-weight: 700 }
+.calc article a,.calc nav a:hover { text-decoration: underline; text-underline-offset: .24em }
+.calc-intro { display: grid; grid-template-columns: minmax(0,1fr) 36%; align-items: center; gap: 5% }
+.calc-intro img { width: 100%; aspect-ratio: 1.85; object-fit: cover; border-radius: var(--radius-md) }
+.kicker { display: flex; align-items: center; gap: 10px; color: var(--green-deep); font-size: 13px; font-weight: 800; letter-spacing: .05em }
+.kicker::before { content: ""; width: 26px; height: 3px; background: var(--green); border-radius: 2px }
+
+.calculator { display:grid; grid-template-columns: 1.1fr 1fr; margin: 32px 0 14px; background:white; box-shadow: var(--shadow-md); border-radius: 26px; overflow: hidden; }
 .calc form,.answer { display:flex; flex-direction: column; justify-content: center; padding: clamp(20px,3.5vw,42px); min-width:0 }
 .calc label { display:grid; grid-template-columns: 1fr 126px 44px; align-items:center; gap: 10px; padding: 8px 0; font-size: 14px; font-weight: bold }
 .calc input { width: 100%; border-radius: 10px; padding: 10px 4px; border: 1px solid #bccdc8; font: 600 18px/1.4 system-ui; color: var(--ink); text-align:right; }
 .calc input:focus { outline: 2px solid var(--green) }
 .calc input:invalid { border-color: #ae3932 }
-.calc button { margin-top:16px; background:transparent; color: var(--green); text-decoration:underline; align-self:flex-start; cursor:pointer; border:0; font: inherit; font-size:14px; padding:6px 0 }
+.calc button { margin-top:16px; background:transparent; color: var(--green-deep); text-decoration:underline; align-self:flex-start; cursor:pointer; border:0; font: inherit; font-size:14px; padding:6px 0 }
 .answer { background:linear-gradient(135deg,#07584f,#063c39); color:white }
-.answer h2,.answer small { color:#c5f1dc }
-.answer p { color:white; min-height: 4em; font-size: 15px }
+.answer h2 { color:#c5f1dc }
+.answer p { color:white; margin:12px 0; font-size: 15px }
 .answer output { font-size: clamp(28px,3.8vw,42px); font-weight: 800; font-variant-numeric:tabular-nums; line-height:1.3; overflow-wrap:anywhere }
-.answer .btn { white-space:normal; text-align:center; background:#d1f691; color:#153e34; font-size:14px; padding:14px 10px; margin: 18px 0 10px }
-.answer small { text-align:center }
-.calc article { padding: 18px 0; font-size:15px }
-.calc nav { display:grid; grid-template-columns:repeat(2,1fr); gap: 12px 24px; padding-top:24px; border-top:1px solid var(--line); font-size:14px }
-.calc nav a:hover { text-decoration:underline }
-@media(max-width:800px) {
- .calculator,.calc nav { grid-template-columns:1fr }
- .calc label { grid-template-columns: minmax(0,1fr) 105px 38px; font-size:13px; gap:6px }
- .calc input { font-size:16px }
- .calc form,.answer { padding:18px }
- .answer p { min-height:0 }
- .calculator { margin:20px 0 }
+.answer .btn { white-space:normal; text-align:center; background:#d1f691; color:#153e34; font-size:14px; padding:14px 10px; margin: 18px 0 0 }
+.calc .calc-note,.calc .byline { color: var(--muted); font-size: 13px }
+.calc-note { text-align: center }
+
+.reading { display: grid; grid-template-columns: 26% minmax(0,1fr); gap: 7%; margin: 52px 0; padding: 44px 0 0; border-top: 1px solid var(--line) }
+.contents { align-self: start; position: sticky; top: 96px; font-size: 14px; color: var(--ink-soft) }
+.contents h2 { font-size: 16px; color: var(--ink) }
+.contents ol { padding-left: 1.6em; list-style: decimal-leading-zero }
+.contents li { padding-left: .35em; margin: 12px 0 }
+.contents li::marker { color: var(--green); font-weight: 700 }
+.contents > a { display: inline-block; margin-top: 10px; color: var(--green-deep); font-weight: 700 }
+.calc article { line-height: 2; overflow-wrap: anywhere }
+.calc article h2 { font-size: clamp(21px,2.4vw,26px); margin: 0 0 20px; letter-spacing: -.02em; text-wrap: pretty }
+.calc article p { margin: 0 0 1em }
+.calc article section + section { margin-top: 46px }
+.calc .formula { background: var(--green-soft); border-left: 4px solid var(--green); padding: 16px 20px; color: var(--green-deep); font-weight: 700; line-height: 1.8 }
+.calc table { border-collapse: collapse; width: 100%; font-size: 15px; font-variant-numeric: tabular-nums; line-height: 1.6; margin-bottom: 22px }
+.calc caption { color: var(--muted); text-align: left; font-size: 14px; margin-bottom: 10px }
+.calc th,.calc td { padding: 13px 14px; text-align: right; border-bottom: 1px solid var(--line) }
+.calc th:first-child { text-align: left }
+.calc thead { background: var(--green-deep); color: white }
+.calc tbody tr:nth-child(even) { background: var(--paper-warm) }
+.calc tbody td:last-child { font-weight: 700; color: var(--green-deep) }
+.calc details p { font-size: 15px; padding: 0 0 8px }
+.calc summary { gap: 12px; padding: 16px 0; min-height: 64px }
+.app-tip { background: var(--paper-warm); padding: clamp(20px,4vw,36px); border-radius: var(--radius-md) }
+.app-tip a,.back { font-size: 14px }
+.app-tip .store-badges { margin: 24px 0 10px; justify-content: start; --badge-h: clamp(34px,10vw,48px) }
+.guide-screens { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; text-align: center; margin: 24px auto; max-width: 460px }
+.guide-screens img { width: min(100%,170px); margin: 0 auto 10px; border-radius: 18px; box-shadow: var(--shadow-sm) }
+.guide-screens figcaption { font-size: 13px; line-height: 1.6; color: var(--ink-soft) }
+.back { display: block; margin-top: 28px; text-align: center }
+.related { display: grid; grid-template-columns: repeat(2,1fr); gap: 14px 24px; padding-top: 32px; border-top: 1px solid var(--line); font-size: 15px; color: var(--green-deep); font-weight: 700 }
+.related h2 { grid-column: 1 / -1; color: var(--ink) }
+
+@media(max-width: 800px) {
+  .calculator,.reading,.related { grid-template-columns: 1fr }
+  .calc label { grid-template-columns: minmax(0,1fr) 105px 38px; font-size: 13px; gap: 6px }
+  .calc input { font-size: 16px }
+  .calc form,.answer { padding: 18px }
+  .calculator { margin: 20px 0 14px }
+  .calc-intro { grid-template-columns: minmax(0,1fr) 32%; gap: 4% }
+  .calc-intro img { aspect-ratio: 1.2 }
+  .calc-intro p { font-size: 15px }
+  .reading { gap: 32px; margin: 32px 0; padding-top: 26px }
+  .contents { position: static }
+  .contents > a { display: none }
+  .calc th,.calc td { padding: 12px 6px; font-size: 13px }
+  .calc article section + section { margin-top: 36px }
+  .calc .formula { padding: 12px; font-size: 15px }
+  .calc-note { text-align: left }
 }
+@media(max-width: 580px) {
+  .calc { display: flex; flex-direction: column }
+  .calc-intro { display: contents }
+  .calc-intro img { order: 1 }
+  .reading,.related { order: 2 }
+  .calc h1 { font-size: clamp(23px,6.9vw,30px); margin: 8px 0 12px }
+  .calc-intro img { aspect-ratio: 2; margin-top: 24px; border-radius: var(--radius-sm); object-position: center }
+  .calc article { font-size: 15px }
+  .answer .btn { margin-top: 6px }
+}
+@media(prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto }
+}
+
+.record-memo pre { padding: 18px 20px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--paper-warm); white-space: pre-wrap; font: inherit; font-size: 15px; user-select: all }
+.record-memo button { padding: 10px 20px; margin: 0 12px 0 0; color: white; background: var(--green-deep); font-weight: 700; text-decoration: none; border-radius: 24px }
+.record-memo [role="status"] { font-size: 14px; color: var(--green-deep) }

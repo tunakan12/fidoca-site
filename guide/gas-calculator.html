@@ -3,25 +3,82 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ガソリン代計算機｜無料・登録不要 | フィドカ</title>
-<meta name="description" content="通勤やお出かけにかかる燃料代と、1kmあたりの費用がわかります。入力した数字はブラウザ内で計算します。">
+<title>ガソリン代計算機｜片道・往復・通勤の燃料費と1kmあたりの目安 | フィドカ</title>
+<meta name="description" content="走行距離・燃費・ガソリン単価を入力して、片道や往復のガソリン代を無料で計算。10kmから300kmまでの早見表と、月20日通勤する場合の計算例も掲載しています。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#07584f">
 <link rel="canonical" href="https://fidoca.jp/guide/gas-calculator.html">
 <link rel="icon" href="../fidoca-icon.png">
-<meta property="og:title" content="ガソリン代計算機 | フィドカ">
-<meta property="og:description" content="通勤やお出かけにかかる燃料代と、1kmあたりの費用がわかります。">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="フィドカ">
+<meta property="og:title" content="ガソリン代計算機｜片道・往復・通勤の燃料費と1kmあたりの目安">
+<meta property="og:description" content="走行距離・燃費・ガソリン単価を入力して、片道や往復のガソリン代を無料で計算。10kmから300kmまでの早見表と、月20日通勤する場合の計算例も掲載しています。">
 <meta property="og:url" content="https://fidoca.jp/guide/gas-calculator.html">
-<meta property="og:image" content="https://fidoca.jp/assets/og-fidoca-v2.png">
-<link rel="stylesheet" href="../assets/home.css">
-<link rel="stylesheet" href="../assets/calculator.css">
+<meta property="og:image" content="https://fidoca.jp/assets/guide/gas-calculator.webp">
+<meta property="og:image:alt" content="海沿いのカーブを走る深緑のコンパクトカー">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "ガソリン代計算機｜片道・往復・通勤の燃料費と1kmあたりの目安",
+      "description": "走行距離・燃費・ガソリン単価を入力して、片道や往復のガソリン代を無料で計算。10kmから300kmまでの早見表と、月20日通勤する場合の計算例も掲載しています。",
+      "mainEntityOfPage": "https://fidoca.jp/guide/gas-calculator.html",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "image": "https://fidoca.jp/assets/guide/gas-calculator.webp",
+      "author": {
+        "@type": "Organization",
+        "name": "フィドカ",
+        "url": "https://fidoca.jp/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "フィドカ",
+          "item": "https://fidoca.jp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "お役立ちガイド",
+          "item": "https://fidoca.jp/guide/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ガソリン代計算機",
+          "item": "https://fidoca.jp/guide/gas-calculator.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="../assets/home.css?v=20261217-1">
+<link rel="stylesheet" href="../assets/calculator.css?v=20261217-2">
 <script defer src="../assets/calculator.js"></script>
 </head>
 <body>
-<header class="site-header"><nav class="nav"><a class="brand" href="../index.html"><img alt="" src="../fidoca-icon.png" width="42" height="42">Fidoca</a><a href="./index.html">お役立ちガイド</a></nav></header>
+<header class="site-header"><nav class="nav" aria-label="サイト内ナビゲーション"><a class="brand" href="../index.html"><img alt="" src="../fidoca-icon.png" width="42" height="42">Fidoca</a><a href="./index.html#calculators">計算ツール一覧</a></nav></header>
 <main class="calc">
-<span class="kicker">フィドカの無料計算ツール</span>
-<h1>ガソリン代計算機</h1>
-<p>通勤やお出かけにかかる燃料代と、1kmあたりの費用がわかります。</p>
-<div class="calculator">
+<header class="calc-intro">
+  <div>
+    <span class="kicker">無料計算ツール・登録不要</span>
+    <h1>ガソリン代計算機</h1>
+    <p>「海まで片道60km。往復でガソリン代はいくら？」走る距離と車の燃費、いつものスタンドの単価を入れると、必要なガソリンの量と1kmあたりの費用もわかります。</p>
+  </div>
+  <img src="../assets/guide/gas-calculator.webp" alt="海沿いのカーブを走る深緑のコンパクトカー" width="1200" height="800" fetchpriority="high">
+</header>
+<div class="calculator" id="calculator">
 <form data-calculator="gas" autocomplete="off">
 <label><span>走行距離（往復なら合計）</span><input type="number" required inputmode="decimal" min="0" max="1000000" step="0.1" value="120"><small>km</small></label>
 <label><span>燃費</span><input type="number" required inputmode="decimal" min="0.1" max="200" step="0.1" value="15"><small>km/L</small></label>
@@ -32,14 +89,81 @@
 <h2>ガソリン代の目安</h2>
 <div aria-live="polite" aria-atomic="true"><output id="result"></output><p id="detail"></p></div>
 <noscript>自動計算にはJavaScriptを有効にしてください。</noscript>
-<a class="btn" href="../index.html#download-title">毎回の記録をフィドカで管理する</a>
-<small>愛車のこと、ぜんぶフィドカ。</small>
+<a class="btn" href="#fidoca">フィドカで毎月の給油代を記録する</a>
 </section>
 </div>
-<article><h2>計算方法と入力例</h2><strong>走行距離 ÷ 燃費 × ガソリン単価</strong><p>片道60kmの往復なら120kmを入力します。燃費15km/L、単価165円なら8L使うので、往復で1,320円です。</p>
-<p>表示額は円単位で丸めています。入力した数値はこのブラウザ内だけで計算します。</p></article>
-<nav aria-label="ほかの無料計算ツール">
+<p class="calc-note">数字を変えると自動で再計算します。入力した数値はこのブラウザ内だけで計算します。</p>
 
+<div class="reading">
+<nav class="contents" aria-label="この記事の目次">
+  <h2>この記事の目次</h2>
+  <ol>
+    <li><a href="#method">片道60kmのドライブ、往復でいくら？</a></li>
+    <li><a href="#examples">10km、100km、300kmのガソリン代</a></li>
+    <li><a href="#tips">通勤にかかる月のガソリン代を見積もる</a></li>
+    <li><a href="#questions">よくある質問</a></li>
+  </ol>
+  <a href="#calculator">↑ 計算機に戻る</a>
+</nav>
+<article aria-labelledby="method">
+<p class="byline">編集　フィドカ　｜　<time datetime="2026-12-17">2026年12月17日</time></p>
+<section>
+<h2 id="method">片道60kmのドライブ、往復でいくら？</h2>
+<p class="formula">ガソリン代（円）＝ 走行距離（km）÷ 燃費（km/L）× 単価（円/L）</p>
+<p>出発前に地図アプリを開くと、目的地まで60km。帰りも同じ道を通るなら、計算機の走行距離には<strong>往復の120km</strong>を入れます。帰りに道の駅へ寄るなら、その分も足しておきましょう。</p>
+<p>燃費15km/Lの車が120kmを走るのに必要なガソリンは、120 ÷ 15で8L。1Lあたり165円なら、片道は660円、往復は<strong>1,320円</strong>です。高速代や駐車場代まで含めて友達と分けるときは、<a href="./split-calculator.html">ドライブ割り勘計算機</a>が使えます。</p>
+</section>
+
+<section>
+<h2 id="examples">10km、100km、300kmのガソリン代</h2>
+<table>
+  <caption>ガソリン単価を165円/Lとした場合の早見表</caption>
+  <thead><tr><th scope="col">走行距離</th><th scope="col">燃費12km/L</th><th scope="col">燃費15km/L</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">10km</th><td>138円</td><td>110円</td></tr>
+    <tr><th scope="row">50km</th><td>688円</td><td>550円</td></tr>
+    <tr><th scope="row">100km</th><td>1,375円</td><td>1,100円</td></tr>
+    <tr><th scope="row">120km</th><td>1,650円</td><td>1,320円</td></tr>
+    <tr><th scope="row">300km</th><td>4,125円</td><td>3,300円</td></tr>
+  </tbody>
+</table>
+<p>同じ100kmでも、燃費が12km/Lか15km/Lかで差は275円。毎週末に同じ距離を走ると、4回で1,100円の差になります。表の金額は1円単位に四捨五入しています。</p>
+</section>
+
+<section>
+<h2 id="tips">通勤にかかる月のガソリン代を見積もる</h2>
+<p>通勤ルートの候補が2つあるときは、まず1kmあたりの費用を出しておくと便利です。単価165円/Lを燃費15km/Lで割ると<strong>1kmあたり11円</strong>。距離の差にこの金額を掛ければ、どのくらい費用が変わるかがわかります。</p>
+<p>例えば自宅から職場まで片道12km、月20日出勤するなら、12km × 2 × 20日で月480km。ガソリン代は5,280円です。片道が2km長い道を選ぶと、ひと月で80km増えて880円の上乗せになります。両方の道で燃費が同じと仮定した例です。</p>
+</section>
+
+<section>
+<h2 id="questions">よくある質問</h2>
+<details>
+  <summary>車の燃費がわからないときは？</summary>
+  <p>まずは車のメーターに出る平均燃費で試せます。給油記録があれば、満タンから次の満タンまでに走った距離を、その間に入れたリットル数で割ってみてください。</p>
+</details>
+<details>
+  <summary>ガソリンが1Lあたり10円上がったら？</summary>
+  <p>月480kmを燃費15km/Lで走る場合、使う量は32L。1Lあたり10円の値上がりで月320円、同じ距離を12か月走ると年3,840円増えます。</p>
+</details>
+<details>
+  <summary>今月のレシートの合計と違うのはなぜ？</summary>
+  <p>計算結果は走った分の燃料費です。月末に満タンにして翌月もそのガソリンで走ると、給油時に支払った金額と今月使った分の金額には差が出ます。</p>
+</details>
+</section>
+
+<section class="app-tip" id="fidoca">
+<h2>毎月いくら払ったか、レシートから振り返る</h2>
+<p>フィドカなら給油レシートを読み取って、給油量や金額を記録できます。月ごとの給油代と実燃費を見比べれば、次のお出かけも自分の車に合った数字で試算できます。</p>
+<a href="./gas-receipt-app.html">給油レシートを読み取って記録する方法 →</a>
+<div class="store-badges"><a class="badge-link" href="https://apps.apple.com/jp/app/%E3%83%95%E3%82%A3%E3%83%89%E3%82%AB/id6781597740" target="_blank" rel="noopener noreferrer"><img class="badge-img" src="../assets/badges/app-store-ja.svg" alt="App Storeからダウンロード" width="147" height="54" loading="lazy"></a><a class="badge-link" href="https://play.google.com/store/apps/details?id=com.shimasaki.fidoca&amp;hl=ja" target="_blank" rel="noopener noreferrer"><img class="badge-img badge-play" src="../assets/badges/google-play-ja.png" alt="Google Playで手に入れよう" width="182" height="54" loading="lazy"></a></div>
+<a href="../app/">ブラウザでフィドカを開く</a>
+</section>
+<a class="back" href="#calculator">↑ 計算機に戻る</a>
+</article>
+</div>
+<nav class="related" aria-label="関連する計算ツールとガイド">
+<h2>関連する計算ツールとガイド</h2>
 <a href="./economy-calculator.html">実燃費計算機</a>
 <a href="./split-calculator.html">ドライブ割り勘計算機</a>
 <a href="./annual-calculator.html">車の年間維持費シミュレーター</a>
